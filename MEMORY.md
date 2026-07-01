@@ -1,0 +1,2 @@
+- [Supabase new key format](supabase-key-format.md) — newer Supabase projects use `sb_publishable_` prefix, not `eyJ` JWT; validate for both.
+- [React Fast Refresh hook split](fast-refresh-hook-split.md) — mixing a component and a hook export in the same file breaks HMR; always put hooks in a separate file.
